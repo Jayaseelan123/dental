@@ -1,0 +1,7 @@
+{
+  "name": "CloveCare Dental Portal",
+  "description": "A premium dental healthcare platform inspired by Clove Dental, featuring AI-powered symptom analysis, clinic discovery, and appointment booking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
